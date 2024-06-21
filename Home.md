@@ -44,13 +44,13 @@ By considering these factors and establishing a well-defined scope, pen testers 
 
 ## **Common Mistakes in Scoping and How to Avoid Them**
  
-> * **Lack of Clear Objectives:**One of the primary mistakes when scoping is failing to establish clear objectives for testing. Hence, to ensure that any tests conducted meet organization security goals and objectives effectively. 
+> * **Lack of Clear Objectives:** One of the primary mistakes when scoping is failing to establish clear objectives for testing. Hence, to ensure that any tests conducted meet organization security goals and objectives effectively. 
 
-> * **Overlooking Critical Assets:**Another frequent error involves remembering to identify all assets which need testing to ensure vulnerabilities are noticed.
+> * **Overlooking Critical Assets:** Another frequent error involves remembering to identify all assets which need testing to ensure vulnerabilities are noticed.
  
-> * **Communication Issues:**Miscommunication between testing teams and organizations can lead to misalignment in objectives and scope, so it is vitally important that clear channels for communication be established between all involved in the scoping process and testing team objectives and scope. 
+> * **Communication Issues:** Miscommunication between testing teams and organizations can lead to misalignment in objectives and scope, so it is vitally important that clear channels for communication be established between all involved in the scoping process and testing team objectives and scope. 
 
-> * **Unclear Testing Methods:**Unclear testing methods can lead to confusion and ineffective testing. Therefore, it is important to establish testing tools and methodologies to ensure comprehensive and effective testing.
+> * **Unclear Testing Methods:** Unclear testing methods can lead to confusion and ineffective testing. Therefore, it is important to establish testing tools and methodologies to ensure comprehensive and effective testing.
 
 ### **Best Practices for Scoping in Penetration Testing**
 
