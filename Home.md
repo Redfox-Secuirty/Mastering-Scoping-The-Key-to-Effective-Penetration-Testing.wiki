@@ -16,6 +16,7 @@ Moreover, scoping plays a crucial role in analyzing all relevant assets. Without
 Determining the scope of testing is critical in developing an effective pen testing strategy. Testing should consider organizational objectives, the criticality of assets, and regulatory requirements when setting boundaries. Following are some steps for defining this scope of testing: 
 
 > * **Locate Assets to Test**
+
 The initial step should be identifying what assets to test, including systems, networks, and applications essential for running an organization’s operations.
 
 > * **Decide on Testing Methods**
